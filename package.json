@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "seed:fundadora": "node --env-file=.env.local --experimental-strip-types scripts/seed-fundadora.ts"
+    "seed:fundadora": "node --env-file=.env.local --experimental-strip-types scripts/seed-fundadora.ts",
+    "seed:contenido": "node --env-file=.env.local --experimental-strip-types scripts/seed-contenido.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

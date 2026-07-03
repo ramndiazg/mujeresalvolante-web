@@ -5,6 +5,7 @@ export interface IContenido extends Document {
   tipo: "texto" | "video" | "pdf";
   titulo: string;
   url: string;
+  contenido_texto: string;
   orden: number;
   duracion_minutos: number;
 }
@@ -14,6 +15,7 @@ const ContenidoSchema = new Schema<IContenido>({
   tipo: { type: String, enum: ["texto", "video", "pdf"], required: true },
   titulo: { type: String, required: true, trim: true },
   url: { type: String, default: "" },
+  contenido_texto: { type: String, default: "" },
   orden: { type: Number, required: true },
   duracion_minutos: { type: Number, default: 0 },
 });
